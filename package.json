@@ -1,0 +1,39 @@
+{
+  "name": "sentinel-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The context-aware AI incident commander for enterprise data.",
+  "license": "Apache-2.0",
+  "author": "Sharon33A",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sharon33A/sentinel-ai.git"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n frontend,backend \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "backend\\.venv\\Scripts\\python.exe -X utf8 -m uvicorn app.main:app --reload --app-dir backend",
+    "build": "npm run build:frontend",
+    "build:frontend": "npm --prefix frontend run build",
+    "lint": "npm run lint:frontend",
+    "lint:frontend": "npm --prefix frontend run lint"
+  },
+  "keywords": [
+    "datahub",
+    "ai",
+    "fastapi",
+    "nextjs",
+    "gemini",
+    "incident-management",
+    "metadata",
+    "enterprise",
+    "hackathon"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
